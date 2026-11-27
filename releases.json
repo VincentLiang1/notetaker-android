@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "versionCode": 41,
+   "versionName": "0.0.41",
+   "date": "2026-11-28",
+   "notes": {
+    "zh-Hant": "• 「回報問題」改名為「意見與問題回報」：有建議也歡迎從這裡寄給我們（設定 › 關於）",
+    "en": "• \"Report a Problem\" is now \"Feedback\": you can send us suggestions there too (Settings › About)",
+    "zh-Hans": "• 「回报问题」改名为「意见与问题回报」：有建议也欢迎从这里寄给我们（设置 › 关于）"
+   }
+  },
+  {
    "versionCode": 40,
    "versionName": "0.0.40",
    "date": "2026-11-19",
@@ -289,17 +299,7 @@
     "en": "• Transcript text sizes adjusted for easier reading\n• Meeting page buttons no longer crowd together with large text",
     "zh-Hans": "• 逐字稿字级调整，更好读\n• 大字体时单场页的按钮不再挤在一起"
    }
-  },
-  {
-   "versionCode": 11,
-   "versionName": "0.0.11",
-   "date": "2026-11-05",
-   "notes": {
-    "zh-Hant": "• 錄音中的逐字稿頁往上捲不會再被拉回，有「回到最新」可按\n• 即時逐字稿更穩定\n• 命名頁與匯入的等待畫面改善",
-    "en": "• Scrolling up on the live transcript no longer jumps back; tap Back to latest\n• More reliable live transcript\n• Better waiting screens when naming and importing",
-    "zh-Hans": "• 录音中的逐字稿页往上卷不会再被拉回，有「回到最新」可按\n• 实时逐字稿更稳定\n• 命名页与导入的等待画面改善"
-   }
   }
  ],
- "trimmedThrough": 10
+ "trimmedThrough": 11
 }
