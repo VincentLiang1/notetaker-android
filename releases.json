@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "versionCode": 42,
+   "versionName": "0.0.42",
+   "date": "2026-11-29",
+   "notes": {
+    "zh-Hant": "• 英文、簡體中文的會議也可以送進知識庫了（原本只收繁體中文）",
+    "en": "• English and Simplified Chinese meetings can now be sent to the knowledge base too (it used to take Traditional Chinese only)",
+    "zh-Hans": "• 英文、简体中文的会议也可以发送到知识库了（原本只收繁体中文）"
+   }
+  },
+  {
    "versionCode": 41,
    "versionName": "0.0.41",
    "date": "2026-11-28",
@@ -289,17 +299,7 @@
     "en": "• After low battery or overheating slowdowns end, the live transcript no longer processes the same stretch twice",
     "zh-Hans": "• 电量低或过热降级恢复后，实时逐字稿不再重复整理同一段"
    }
-  },
-  {
-   "versionCode": 12,
-   "versionName": "0.0.12",
-   "date": "2026-11-05",
-   "notes": {
-    "zh-Hant": "• 逐字稿字級調整，更好讀\n• 大字體時單場頁的按鈕不再擠在一起",
-    "en": "• Transcript text sizes adjusted for easier reading\n• Meeting page buttons no longer crowd together with large text",
-    "zh-Hans": "• 逐字稿字级调整，更好读\n• 大字体时单场页的按钮不再挤在一起"
-   }
   }
  ],
- "trimmedThrough": 11
+ "trimmedThrough": 12
 }
