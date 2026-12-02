@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "versionCode": 43,
+   "versionName": "0.0.43",
+   "date": "2026-12-02",
+   "notes": {
+    "zh-Hant": "• 系統字型調很大時，首頁左上的 App 名稱會自動縮短，右上的功能鈕一律保留",
+    "en": "• With very large system fonts, the app name on the home screen now shortens itself so the buttons at the top right always stay visible",
+    "zh-Hans": "• 系统字体调很大时，首页左上的 App 名称会自动缩短，右上的功能钮一律保留"
+   }
+  },
+  {
    "versionCode": 42,
    "versionName": "0.0.42",
    "date": "2026-11-29",
@@ -289,17 +299,7 @@
     "en": "• Redesigned recording screen: a single bar at the top with the timer, level meter and three switches (keep screen on, auto-stop on silence, hide on lock screen)\n• Recording opens on the transcript page; tap ★ to go back to highlights\n• Phone temperature shown in color: green normal, orange warm, purple hot\n• Two-column layout on the inner screen lines up",
     "zh-Hans": "• 录音画面改版：上方缩成一条，计时、音波与三个开关（屏幕不锁、没人说话自动停止、锁屏不显示）都在这里\n• 开始录音先显示逐字稿页，按 ★ 切回重点\n• 手机温度用颜色表示：正常绿、偏热橘、很烫紫\n• 内屏幕两栏排版对齐"
    }
-  },
-  {
-   "versionCode": 13,
-   "versionName": "0.0.13",
-   "date": "2026-11-05",
-   "notes": {
-    "zh-Hant": "• 電量低或過熱降級恢復後，即時逐字稿不再重複整理同一段",
-    "en": "• After low battery or overheating slowdowns end, the live transcript no longer processes the same stretch twice",
-    "zh-Hans": "• 电量低或过热降级恢复后，实时逐字稿不再重复整理同一段"
-   }
   }
  ],
- "trimmedThrough": 12
+ "trimmedThrough": 13
 }
