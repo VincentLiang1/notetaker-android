@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "versionCode": 46,
+   "versionName": "0.0.46",
+   "date": "2026-12-03",
+   "notes": {
+    "zh-Hant": "• 命名完成時開闔手機或旋轉螢幕，聲紋不會再漏記\n• 聲紋同步更穩定：同步不會再中途停住，也不會拿不完整的資料蓋掉好的\n• 聲紋沒改成時會講清楚怎麼辦\n• 錄音保留的說明改清楚：還沒送出的不刪，選「不送出」的到期照刪；同一份逐字稿已經送出過的，錄音到期也會刪",
+    "en": "• Voiceprints are no longer missed if you fold or rotate the phone while finishing naming\n• More reliable voiceprint sync: it no longer stalls midway or overwrites good data with incomplete data\n• Clearer message when a voiceprint change fails\n• Clearer audio retention note: unsent meetings are kept, skipped ones are deleted when due. Audio is also deleted when due if the same transcript was already sent",
+    "zh-Hans": "• 命名完成时开合手机或旋转屏幕，声纹不会再漏记\n• 声纹同步更稳定：同步不会再中途停住，也不会拿不完整的数据覆盖好的\n• 声纹没改成时会讲清楚怎么办\n• 录音保留的说明改清楚：还没发送的不删，选“不发送”的到期照删；同一份逐字稿已经发送过的，录音到期也会删"
+   }
+  },
+  {
    "versionCode": 45,
    "versionName": "0.0.45",
    "date": "2026-12-03",
@@ -289,17 +299,7 @@
     "en": "• Much better offline AI meeting notes: long meetings are now summarized part by part, catching more decisions and action items, and faster\n• Action item owners are guessed by the AI and marked \"(inferred)\"; please double-check them\n• More accurate time estimates",
     "zh-Hans": "• 不上网 AI 整理的会议纪录草稿大幅改进：长会议也一段一段整理，决议与待办抓得更完整，速度也更快\n• 待办的负责人是 AI 推测的，会标上「(推测)」，请自己核对\n• 等待时间的预估更准"
    }
-  },
-  {
-   "versionCode": 16,
-   "versionName": "0.0.16",
-   "date": "2026-11-05",
-   "notes": {
-    "zh-Hant": "• 檢查更新時會列出新版改了什麼，差好幾版就每一版都列\n• 更新說明有繁體中文、英文、簡體中文",
-    "en": "• Check for updates now shows what's new, listing every version you've missed\n• Release notes in Traditional Chinese, English and Simplified Chinese",
-    "zh-Hans": "• 检查更新时会列出新版改了什么，差好几版就每一版都列\n• 更新说明有繁体中文、英文、简体中文"
-   }
   }
  ],
- "trimmedThrough": 15
+ "trimmedThrough": 16
 }
