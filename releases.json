@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "versionCode": 45,
+   "versionName": "0.0.45",
+   "date": "2026-12-03",
+   "notes": {
+    "zh-Hant": "• 聲紋更安全：聲紋檔萬一損壞或暫時讀不到時，不會再被空的資料蓋掉\n• 錄音到期自動刪除更謹慎：逐字稿不見了，或還沒送進知識庫的，錄音會先留著\n• 送進知識庫：超過保留期還沒送出的會議，首頁會提醒；選了「不送」的，錄音到期後會刪除",
+    "en": "• Safer voiceprints: if the voiceprint file is damaged or temporarily unreadable, it is no longer overwritten with empty data\n• More careful automatic deletion: audio is kept if its transcript is missing or it still needs to be sent to your knowledge base\n• Knowledge base: the home screen reminds you of unsent meetings past the retention period; audio of meetings you chose not to send is deleted when it expires",
+    "zh-Hans": "• 声纹更安全：声纹文件万一损坏或暂时读不到时，不会再被空的数据覆盖\n• 录音到期自动删除更谨慎：逐字稿不见了，或还没发送到知识库的，录音会先留着\n• 发送到知识库：超过保留期还没发送的会议，首页会提醒；选了“不发送”的，录音到期后会删除"
+   }
+  },
+  {
    "versionCode": 44,
    "versionName": "0.0.44",
    "date": "2026-12-02",
@@ -289,17 +299,7 @@
     "en": "• Check for updates now shows what's new, listing every version you've missed\n• Release notes in Traditional Chinese, English and Simplified Chinese",
     "zh-Hans": "• 检查更新时会列出新版改了什么，差好几版就每一版都列\n• 更新说明有繁体中文、英文、简体中文"
    }
-  },
-  {
-   "versionCode": 15,
-   "versionName": "0.0.15",
-   "date": "2026-11-05",
-   "notes": {
-    "zh-Hant": "• 錄音畫面上方的狀態條微調：計時不折行、開關排得更整齊\n• 「沒人說話自動停止」選單加上小標題",
-    "en": "• Recording status bar polish: the timer no longer wraps, switches are evenly spaced\n• The auto-stop menu now has a heading",
-    "zh-Hans": "• 录音画面上方的状态条微调：计时不折行、开关排得更整齐\n• 「没人说话自动停止」菜单加上小标题"
-   }
   }
  ],
- "trimmedThrough": 14
+ "trimmedThrough": 15
 }
