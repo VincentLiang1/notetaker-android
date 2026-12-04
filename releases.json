@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "versionCode": 47,
+   "versionName": "0.0.47",
+   "date": "2026-12-04",
+   "notes": {
+    "zh-Hant": "• 刪除聲紋更徹底：刪一個人的全部聲紋不會再留著；刪一筆時，沒列出來但幾乎一樣的也會一起刪\n• 同一段聲音不會重複存進聲紋紀錄\n• 聲紋同步更穩定：兩支同名的手機會分開顯示，只下載到一半的檔不會蓋掉完整的\n• 有講者的聲紋算不出來時，會講清楚哪裡沒記成、怎麼辦\n• 錄音保留的說明補充：送成功過、之後重送失敗的，到期也會刪錄音",
+    "en": "• More thorough voiceprint deletion: deleting a person removes all their samples; deleting one also removes near-identical hidden ones\n• The same voice sample is no longer saved twice\n• Steadier voiceprint sync: same-named phones are listed separately; a half-downloaded file no longer replaces a complete one\n• Clearer message when a speaker's voiceprint can't be computed\n• Retention note: audio sent once that later fails to resend is also deleted when due",
+    "zh-Hans": "• 删除声纹更彻底：删除某人的全部声纹后不会再残留；删除一条时，未列出但几乎相同的也会一并删除\n• 同一段声音不会重复存入声纹记录\n• 声纹同步更稳定：两部同名手机会分开显示，只下载了一半的文件不会覆盖完整的文件\n• 有发言人的声纹无法计算时，会说明哪里没保存、该怎么办\n• 录音保留说明补充：发送成功过、之后重发失败的，到期也会删除录音"
+   }
+  },
+  {
    "versionCode": 46,
    "versionName": "0.0.46",
    "date": "2026-12-03",
@@ -289,17 +299,7 @@
     "en": "• After tapping \"Later\" on the update prompt, it won't ask again for 24 hours (you can still check in Settings › About › Check for updates)\n• Fixed the update prompt reappearing when rotating the screen",
     "zh-Hans": "• 新版提示按「以后再说」后，24 小时内不再提醒（要更新可到 设置 › 关于 › 检查更新）\n• 修正转动屏幕时新版提示又跳出来"
    }
-  },
-  {
-   "versionCode": 17,
-   "versionName": "0.0.17",
-   "date": "2026-11-06",
-   "notes": {
-    "zh-Hant": "• 不上網 AI 整理的會議紀錄草稿大幅改進：長會議也一段一段整理，決議與待辦抓得更完整，速度也更快\n• 待辦的負責人是 AI 推測的，會標上「(推測)」，請自己核對\n• 等待時間的預估更準",
-    "en": "• Much better offline AI meeting notes: long meetings are now summarized part by part, catching more decisions and action items, and faster\n• Action item owners are guessed by the AI and marked \"(inferred)\"; please double-check them\n• More accurate time estimates",
-    "zh-Hans": "• 不上网 AI 整理的会议纪录草稿大幅改进：长会议也一段一段整理，决议与待办抓得更完整，速度也更快\n• 待办的负责人是 AI 推测的，会标上「(推测)」，请自己核对\n• 等待时间的预估更准"
-   }
   }
  ],
- "trimmedThrough": 16
+ "trimmedThrough": 17
 }
