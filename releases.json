@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "versionCode": 48,
+   "versionName": "0.0.48",
+   "date": "2026-12-17",
+   "notes": {
+    "zh-Hant": "• 錄音畫面在手機字型調大或螢幕較窄時，右上角三個開關不會再被擠掉\n• 「重點 | 逐字稿」切換鈕在字型調大時，字不會再被切掉\n• 暫停中，「已暫停」和計時擠不下時會一起縮小",
+    "en": "• Recording screen: the three switches on the status bar no longer get pushed off with large fonts or narrow screens\n• The Highlights | Transcript switch no longer clips its text with large fonts\n• While paused, the Paused label and the timer shrink together when space is tight",
+    "zh-Hans": "• 录音画面在手机字体调大或屏幕较窄时，右上角三个开关不会再被挤掉\n• 「重点 | 逐字稿」切换钮在字体调大时，字不会再被切掉\n• 暂停中，「已暂停」和计时挤不下时会一起缩小"
+   }
+  },
+  {
    "versionCode": 47,
    "versionName": "0.0.47",
    "date": "2026-12-04",
@@ -289,17 +299,7 @@
     "en": "• Offline AI draft: when one part of a long meeting goes off track, the decisions and action items already written for it are kept instead of discarded\n• Offline AI draft: action item deadlines may be paraphrased (e.g. \"within two weeks\"); only dates and weekdays not in the transcript are blocked",
     "zh-Hans": "• 离线 AI 草稿：长会议有一段整理得不顺时，不再整段丢掉，已写好的决议与待办照收\n• 离线 AI 草稿：待办的期限可以是改写过的说法（例如「预计两周内」），只挡原文没有的日期与星期"
    }
-  },
-  {
-   "versionCode": 18,
-   "versionName": "0.0.18",
-   "date": "2026-11-06",
-   "notes": {
-    "zh-Hant": "• 新版提示按「以後再說」後，24 小時內不再提醒（要更新可到 設定 › 關於 › 檢查更新）\n• 修正轉動螢幕時新版提示又跳出來",
-    "en": "• After tapping \"Later\" on the update prompt, it won't ask again for 24 hours (you can still check in Settings › About › Check for updates)\n• Fixed the update prompt reappearing when rotating the screen",
-    "zh-Hans": "• 新版提示按「以后再说」后，24 小时内不再提醒（要更新可到 设置 › 关于 › 检查更新）\n• 修正转动屏幕时新版提示又跳出来"
-   }
   }
  ],
- "trimmedThrough": 17
+ "trimmedThrough": 18
 }
