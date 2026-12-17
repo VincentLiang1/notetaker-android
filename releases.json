@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "versionCode": 49,
+   "versionName": "0.0.49",
+   "date": "2026-12-17",
+   "notes": {
+    "zh-Hant": "• 手機字型調到很大時，錄音畫面的標題、狀態條和切換鈕會停在適當大小，不會再擠到字被切掉\n• 很窄的螢幕暫停時，計時不會再被切掉\n• 暫停或被打斷時，音量條換成一條灰線，一看就知道沒在錄",
+    "en": "• With very large system font sizes, the recording screen's title, status bar and tab switch now stop at a readable size instead of getting cut off\n• On very narrow screens, the timer is no longer cut off while paused\n• While paused or interrupted, the level meter turns into a gray line so it's clear nothing is being recorded",
+    "zh-Hans": "• 手机字体调到很大时，录音画面的标题、状态条和切换钮会停在适当大小，不会再挤到字被切掉\n• 很窄的屏幕暂停时，计时不会再被切掉\n• 暂停或被打断时，音量条换成一条灰线，一看就知道没在录"
+   }
+  },
+  {
    "versionCode": 48,
    "versionName": "0.0.48",
    "date": "2026-12-17",
@@ -289,17 +299,7 @@
     "en": "• Offline AI draft: when one part of a long meeting goes off track, only that part is skipped; other decisions and action items are kept\n• Offline AI draft: words like \"percent\" in Chinese are no longer mistaken for numbers, so items are not wrongly dropped\n• Offline AI draft: an action item's owner written on the next line is joined back to that item\n• Offline AI draft: fewer summaries that list technical terms not discussed in the meeting",
     "zh-Hans": "• 离线 AI 草稿：长会议某一段整理时鬼打墙，只略过打转的那部分，其他决议与待办照收\n• 离线 AI 草稿：不再把「百分比」「万一」这类字当成数字而误丢条目\n• 离线 AI 草稿：待办的负责人写到下一行时，会接回原本那一条\n• 离线 AI 草稿：减少把没谈到的专有名词一长串写进摘要"
    }
-  },
-  {
-   "versionCode": 19,
-   "versionName": "0.0.19",
-   "date": "2026-11-06",
-   "notes": {
-    "zh-Hant": "• 離線 AI 草稿：長會議有一段整理得不順時，不再整段丟掉，已寫好的決議與待辦照收\n• 離線 AI 草稿：待辦的期限可以是改寫過的說法（例如「預計兩週內」），只擋原文沒有的日期與星期",
-    "en": "• Offline AI draft: when one part of a long meeting goes off track, the decisions and action items already written for it are kept instead of discarded\n• Offline AI draft: action item deadlines may be paraphrased (e.g. \"within two weeks\"); only dates and weekdays not in the transcript are blocked",
-    "zh-Hans": "• 离线 AI 草稿：长会议有一段整理得不顺时，不再整段丢掉，已写好的决议与待办照收\n• 离线 AI 草稿：待办的期限可以是改写过的说法（例如「预计两周内」），只挡原文没有的日期与星期"
-   }
   }
  ],
- "trimmedThrough": 18
+ "trimmedThrough": 19
 }
