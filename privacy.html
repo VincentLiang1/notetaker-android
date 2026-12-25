@@ -18,16 +18,18 @@
 </head>
 <body>
 <h1>會議助手 隱私權政策（Android 版）</h1>
-<p class="date">最後更新：2026 年 11 月 5 日</p>
+<p class="date">最後更新：2026 年 12 月 25 日</p>
 
-<p>會議助手在你的 Android 手機上錄音、轉成逐字稿。<strong>你的錄音、逐字稿與會議內容不會離開你的手機</strong>，我們也沒有伺服器可以收。唯一的例外是下面「Google 的系統元件」那一段：手機內建的 Gemini Nano 會把不含會議內容的使用統計送給 Google。</p>
+<p>會議助手在你的 Android 手機上錄音、轉成逐字稿。<strong>除非你自己選擇送出或分享，你的錄音、逐字稿與會議內容不會離開你的手機</strong>，我們也沒有伺服器可以收。另外，Google 的系統元件會把不含會議內容的使用統計送給 Google，見下面「Google 的系統元件」。</p>
 
 <h2>錄音與逐字稿</h2>
 <ul>
-  <li>錄音、逐字稿、會議草稿都在你的手機上產生、存在你的手機上，不會上傳。</li>
+  <li>錄音、逐字稿、會議草稿都在你的手機上產生、存在你的手機上；除了下面寫的、由你選擇的情況，不會上傳。</li>
   <li>講者聲紋與與會名單只存在你的手機上。</li>
   <li>你按「分享」或「上傳 ChatGPT 或 Claude」時，檔案交給你選的 App（郵件、LINE、ChatGPT、Claude 等），之後由那個 App 處理。</li>
   <li>你在設定裡自己選了「送出資料夾」或「聲紋同步資料夾」時，App 會把檔案寫進你選的資料夾。如果那是雲端硬碟（例如 Google 雲端硬碟）的資料夾，檔案會由那個雲端服務上傳與保存。</li>
+  <li>行動知識庫（LLM Wiki，目前在測試版提供）：你選了這個用法並登入 GitHub 後，按「送出」會把那一份逐字稿（含講者名字），或文件、照片轉成的文字與檔名，送到你自己選的 GitHub 私人 repo。錄音不會送上 GitHub。送上去的內容由 GitHub 保存，刪掉檔案後仍會留在 repo 的歷史紀錄裡。你在 Claude 建立的排程會讀取那個 repo，由 Anthropic 依你跟他們的約定處理。</li>
+  <li>你開啟原件備份時，匯入的文件與照片原件會寫進你選的資料夾；如果那是雲端硬碟的資料夾，由那個雲端服務上傳與保存。</li>
   <li>App 的資料不參加 Google 雲端備份。</li>
 </ul>
 
@@ -36,13 +38,15 @@
   <li>錄完自動取會議名稱、產生會議草稿，用的是「Gemini Nano」：Android 手機內建、在手機上執行的模型，會議內容不會送出手機。</li>
   <li>App 透過 Google 的 ML Kit 使用 Gemini Nano（包括檢查這支手機能不能用 Gemini Nano）。ML Kit 會把診斷與使用統計送給 Google：裝置與安裝的識別碼、裝置與 App 的資訊、設定的語言、處理時間、輸入與輸出的<strong>長度</strong>、錯誤碼。<strong>不含會議內容</strong>，用途是讓 Google 改善與診斷這項功能。這由 Google 處理，App 無法關閉。</li>
   <li>會議草稿也可以改用下載的「Qwen」或「Gemma」，這兩個模型完全在手機上執行，不會連網。</li>
+  <li>把照片與掃描文件轉成文字（目前在測試版提供），用的是 ML Kit 文字辨識，在手機上執行，照片與文字不會送給 Google。ML Kit 同樣會送出上面說的診斷與使用統計。</li>
   <li>轉文字用的模型由 Google Play 跟 App 一起下載。Google Play 下載時會用到你的裝置資訊與 App 版本（用來派送對的檔案），這由 Google Play 處理。</li>
 </ul>
 
 <h2>網路連線</h2>
 <ul>
-  <li>App 自己只在你按了下載時，從 Hugging Face 下載離線 AI 模型（Qwen、Gemma）。下載不會帶上你的任何資料。</li>
+  <li>你按了下載時，App 從 Hugging Face 下載離線 AI 模型（Qwen、Gemma）。下載不會帶上你的任何資料。</li>
   <li>檢查更新時，有沒有新版由手機上的 Google Play 回答；有新版時，App 從本網站（GitHub Pages）讀一個公開的更新說明檔，列出新版改了什麼。讀檔不會帶上你的任何資料。</li>
+  <li>你登入 GitHub 後（目前在測試版提供），App 會連到 GitHub，用來送出你選的內容、查看收件狀態、下載你加入的 LLM Wiki。登入憑證加密存在手機上，不會傳給我們；登出就刪除。沒登入 GitHub 就不會有這些連線。</li>
   <li>除此之外，App 不會自己開網路連線。</li>
 </ul>
 
@@ -62,16 +66,18 @@
 <hr>
 
 <h1 lang="en">Notetaker Privacy Policy (Android)</h1>
-<p class="date" lang="en">Last updated: November 5, 2026</p>
+<p class="date" lang="en">Last updated: December 25, 2026</p>
 <div lang="en">
-<p>Notetaker records meetings and turns them into transcripts on your Android phone. <strong>Your recordings, transcripts and meeting content never leave your phone</strong>, and we have no server to collect them. The one exception is described under "Google system components": the built-in Gemini Nano sends Google usage statistics that contain no meeting content.</p>
+<p>Notetaker records meetings and turns them into transcripts on your Android phone. <strong>Unless you choose to send or share them, your recordings, transcripts and meeting content stay on your phone</strong>, and we have no server to collect them. Separately, Google system components send Google usage statistics that contain no meeting content; see "Google system components" below.</p>
 
 <h2>Recordings and transcripts</h2>
 <ul>
-  <li>Recordings, transcripts and meeting drafts are made on your phone and stay there. Nothing is uploaded.</li>
+  <li>Recordings, transcripts and meeting drafts are made on your phone and stay there. Nothing is uploaded except in the cases below, which you choose.</li>
   <li>Speaker voiceprints and attendee lists are stored only on your phone.</li>
   <li>When you tap Share or "Upload to ChatGPT or Claude", the file goes to the app you pick (Gmail, Messages, ChatGPT, Claude and so on), which handles it from then on.</li>
   <li>If you choose a send folder or a voiceprint sync folder in Settings, the app writes files into the folder you picked. If that folder is in a cloud drive (such as Google Drive), the cloud service uploads and stores those files.</li>
+  <li>Mobile knowledge base (LLM Wiki, currently in the test version): after you choose it and sign in to GitHub, tapping Send uploads that transcript (including speaker names), or the text and file name of a document or photo, to the private GitHub repository you picked. Recordings are never uploaded to GitHub. GitHub stores what you send, and it stays in the repository history even after the file is deleted. The scheduled task you create in Claude reads that repository, and Anthropic handles it under your agreement with them.</li>
+  <li>When you turn on original file backup, the documents and photos you import are written to the folder you picked. If that folder is in a cloud drive, the cloud service uploads and stores them.</li>
   <li>App data is excluded from Google cloud backup.</li>
 </ul>
 
@@ -80,13 +86,15 @@
   <li>Automatic meeting titles and meeting drafts use Gemini Nano, a model built into Android that runs on your phone. Meeting content does not leave the phone.</li>
   <li>The app uses Gemini Nano through Google's ML Kit (including checking whether your phone supports Gemini Nano). ML Kit sends diagnostic and usage statistics to Google: device and installation identifiers, device and app information, the configured language, processing time, the <strong>length</strong> of inputs and outputs, and error codes. <strong>It contains no meeting content.</strong> Google uses it to improve and diagnose the feature. Google handles this, and the app cannot turn it off.</li>
   <li>Meeting drafts can also use the downloadable "Qwen" or "Gemma" models, which run entirely on your phone and never connect to the internet.</li>
+  <li>Turning photos and scanned documents into text (currently in the test version) uses ML Kit text recognition, which runs on your phone. The photos and the text are not sent to Google. ML Kit sends the same diagnostics and usage statistics described above.</li>
   <li>The speech recognition models are downloaded by Google Play together with the app. Google Play uses your device information and app version to deliver the right files. Google Play handles this.</li>
 </ul>
 
 <h2>Network</h2>
 <ul>
-  <li>The app itself connects only when you choose to download an offline AI model (Qwen, Gemma) from Hugging Face. No personal data is sent.</li>
+  <li>When you choose to download an offline AI model (Qwen, Gemma), the app downloads it from Hugging Face. No personal data is sent.</li>
   <li>When checking for updates, Google Play on your phone says whether a new version exists. If one does, the app reads a public release notes file from this website (GitHub Pages) to show what changed. No personal data is sent.</li>
+  <li>After you sign in to GitHub (currently in the test version), the app connects to GitHub to send what you chose, check whether it has been filed, and download the LLM Wikis you added. Your sign-in token is stored encrypted on your phone and is never sent to us; signing out deletes it. Without a GitHub sign-in, none of these connections happen.</li>
   <li>Apart from that, the app opens no network connections of its own.</li>
 </ul>
 
