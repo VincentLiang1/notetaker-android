@@ -29,7 +29,7 @@
   <li>你按「分享」或「上傳 ChatGPT 或 Claude」時，檔案交給你選的 App（郵件、LINE、ChatGPT、Claude 等），之後由那個 App 處理。</li>
   <li>你在設定裡自己選了「送出資料夾」或「聲紋同步資料夾」時，App 會把檔案寫進你選的資料夾。如果那是雲端硬碟（例如 Google 雲端硬碟）的資料夾，檔案會由那個雲端服務上傳與保存。</li>
   <li>行動知識庫（LLM Wiki，目前在測試版提供）：你選了這個用法並登入 GitHub 後，按「送出」會把那一份逐字稿（含講者名字），或文件、照片轉成的文字與檔名，送到你自己選的 GitHub 私人 repo。錄音不會送上 GitHub。送上去的內容由 GitHub 保存，刪掉檔案後仍會留在 repo 的歷史紀錄裡。你在 Claude 建立的排程會讀取那個 repo，由 Anthropic 依你跟他們的約定處理。</li>
-  <li>你開啟原件備份時，匯入的文件與照片原件會寫進你選的資料夾；如果那是雲端硬碟的資料夾，由那個雲端服務上傳與保存。</li>
+  <li>你開啟原件備份時，按「送出」會把會議逐字稿（含講者名字）、匯入的文件與照片原件寫進你選的資料夾；如果那是雲端硬碟的資料夾，由那個雲端服務上傳與保存。</li>
   <li>App 的資料不參加 Google 雲端備份。</li>
 </ul>
 
@@ -46,7 +46,7 @@
 <ul>
   <li>你按了下載時，App 從 Hugging Face 下載離線 AI 模型（Qwen、Gemma）。下載不會帶上你的任何資料。</li>
   <li>檢查更新時，有沒有新版由手機上的 Google Play 回答；有新版時，App 從本網站（GitHub Pages）讀一個公開的更新說明檔，列出新版改了什麼。讀檔不會帶上你的任何資料。</li>
-  <li>你登入 GitHub 後（目前在測試版提供），App 會連到 GitHub，用來送出你選的內容、查看收件狀態、下載你加入的 LLM Wiki。登入憑證加密存在手機上，不會傳給我們；登出就刪除。沒登入 GitHub 就不會有這些連線。</li>
+  <li>你登入 GitHub 後（目前在測試版提供），App 會連到 GitHub，用來建立你要的私人 repo 與整理規則檔、送出你選的內容、查看收件狀態、下載你加入的 LLM Wiki。登入憑證加密存在手機上，不會傳給我們；登出就刪除。沒登入 GitHub 就不會有這些連線。</li>
   <li>除此之外，App 不會自己開網路連線。</li>
 </ul>
 
@@ -77,7 +77,7 @@
   <li>When you tap Share or "Upload to ChatGPT or Claude", the file goes to the app you pick (Gmail, Messages, ChatGPT, Claude and so on), which handles it from then on.</li>
   <li>If you choose a send folder or a voiceprint sync folder in Settings, the app writes files into the folder you picked. If that folder is in a cloud drive (such as Google Drive), the cloud service uploads and stores those files.</li>
   <li>Mobile knowledge base (LLM Wiki, currently in the test version): after you choose it and sign in to GitHub, tapping Send uploads that transcript (including speaker names), or the text and file name of a document or photo, to the private GitHub repository you picked. Recordings are never uploaded to GitHub. GitHub stores what you send, and it stays in the repository history even after the file is deleted. The scheduled task you create in Claude reads that repository, and Anthropic handles it under your agreement with them.</li>
-  <li>When you turn on original file backup, the documents and photos you import are written to the folder you picked. If that folder is in a cloud drive, the cloud service uploads and stores them.</li>
+  <li>When you turn on original file backup, tapping Send writes the meeting transcript (including speaker names), or the original document or photos you imported, to the folder you picked. If that folder is in a cloud drive, the cloud service uploads and stores them.</li>
   <li>App data is excluded from Google cloud backup.</li>
 </ul>
 
@@ -94,7 +94,7 @@
 <ul>
   <li>When you choose to download an offline AI model (Qwen, Gemma), the app downloads it from Hugging Face. No personal data is sent.</li>
   <li>When checking for updates, Google Play on your phone says whether a new version exists. If one does, the app reads a public release notes file from this website (GitHub Pages) to show what changed. No personal data is sent.</li>
-  <li>After you sign in to GitHub (currently in the test version), the app connects to GitHub to send what you chose, check whether it has been filed, and download the LLM Wikis you added. Your sign-in token is stored encrypted on your phone and is never sent to us; signing out deletes it. Without a GitHub sign-in, none of these connections happen.</li>
+  <li>After you sign in to GitHub (currently in the test version), the app connects to GitHub to set up the private repository and rule files you asked for, send what you chose, check whether it has been filed, and download the LLM Wikis you added. Your sign-in token is stored encrypted on your phone and is never sent to us; signing out deletes it. Without a GitHub sign-in, none of these connections happen.</li>
   <li>Apart from that, the app opens no network connections of its own.</li>
 </ul>
 
